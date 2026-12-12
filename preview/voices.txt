@@ -1,0 +1,4 @@
+file '../voiceovers/voiceover-part1-female.mp3'
+file '../voiceovers/voiceover-part2-male.mp3'
+file '../voiceovers/voiceover-part3-female.mp3'
+file '../voiceovers/voiceover-part4-male.mp3'

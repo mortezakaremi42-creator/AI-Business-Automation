@@ -1,0 +1,15 @@
+file 'images/scene1-hook-neurons.jpg'
+duration 8
+file 'images/scene2-synapses.jpg'
+duration 8
+file 'images/scene3-music-brain.jpg'
+duration 8
+file 'images/scene4-sleep-brain.jpg'
+duration 8
+file 'images/scene5-memory-puzzle.jpg'
+duration 8
+file 'images/scene6-brain-energy.jpg'
+duration 8
+file 'images/scene7-cta.jpg'
+duration 18.86
+file 'images/scene7-cta.jpg'
