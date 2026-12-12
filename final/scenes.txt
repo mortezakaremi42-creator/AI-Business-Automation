@@ -1,0 +1,7 @@
+file '/home/user/AI-Business-Automation/final/scenes/scene1.mp4'
+file '/home/user/AI-Business-Automation/final/scenes/scene2.mp4'
+file '/home/user/AI-Business-Automation/final/scenes/scene3.mp4'
+file '/home/user/AI-Business-Automation/final/scenes/scene4.mp4'
+file '/home/user/AI-Business-Automation/final/scenes/scene5.mp4'
+file '/home/user/AI-Business-Automation/final/scenes/scene6.mp4'
+file '/home/user/AI-Business-Automation/final/scenes/scene7.mp4'
