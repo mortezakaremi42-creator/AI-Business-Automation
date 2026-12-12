@@ -1,0 +1,74 @@
+{
+  "voice_seconds": 66.86,
+  "video_seconds": 66.86,
+  "scenes": [
+    {
+      "scene": 1,
+      "file": "scene1-hook-neurons.jpg",
+      "start": 0.0,
+      "end": 8.28,
+      "dur": 8.28,
+      "cut_on_pause": null
+    },
+    {
+      "scene": 2,
+      "file": "scene2-synapses.jpg",
+      "start": 8.28,
+      "end": 13.51,
+      "dur": 5.23,
+      "cut_on_pause": true
+    },
+    {
+      "scene": 3,
+      "file": "scene3-music-brain.jpg",
+      "start": 13.51,
+      "end": 21.54,
+      "dur": 8.03,
+      "cut_on_pause": true
+    },
+    {
+      "scene": 4,
+      "file": "scene4-sleep-brain.jpg",
+      "start": 21.54,
+      "end": 29.79,
+      "dur": 8.25,
+      "cut_on_pause": true
+    },
+    {
+      "scene": 5,
+      "file": "scene5-memory-puzzle.jpg",
+      "start": 29.79,
+      "end": 39.47,
+      "dur": 9.68,
+      "cut_on_pause": true
+    },
+    {
+      "scene": 6,
+      "file": "scene6-brain-energy.jpg",
+      "start": 39.47,
+      "end": 49.91,
+      "dur": 10.44,
+      "cut_on_pause": true
+    },
+    {
+      "scene": 7,
+      "file": "scene7-cta.jpg",
+      "start": 49.91,
+      "end": 66.86,
+      "dur": 16.95,
+      "cut_on_pause": true
+    }
+  ],
+  "chapter_times": [
+    "0:00",
+    "0:08",
+    "0:14",
+    "0:22",
+    "0:30",
+    "0:39",
+    "0:50"
+  ],
+  "final_video": "final/why-your-brain-01.mp4",
+  "cover": "final/cover.jpg",
+  "cover_mb": 0.16
+}
