@@ -1,0 +1,32 @@
+{
+  "durationSeconds": 169.07999999999998,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "videoCodec": "h264",
+  "audioCodec": "aac",
+  "fullVideoAndAudioDecodePassed": true,
+  "narration": "3 actual generated Persian male voice clips, selected voice",
+  "audio": "Narration plus original synthesized music and effects actually muxed into MP4",
+  "backgrounds": "3 AI-generated painted background plates, scaled to delivery canvas",
+  "animation": "Procedural articulated 2D actors, facial gestures, props, rain and camera; not studio hand-drawn character animation",
+  "shotCount": 24,
+  "subtitleTiming": "Approximate phrase-level timings, not forced word alignment",
+  "viralPerformance": "Not guaranteed or measured",
+  "loudness": {
+    "input_i": "-18.10",
+    "input_tp": "-3.42",
+    "input_lra": "2.90",
+    "input_thresh": "-28.85",
+    "output_i": "-16.00",
+    "output_tp": "-1.50",
+    "output_lra": "2.80",
+    "output_thresh": "-26.72",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.00"
+  },
+  "bytes": 36938501,
+  "sha256": "a655226c62106a1418f1406035856ddb831c28c670c6d8d5de4eb89391dfc4f2"
+}
